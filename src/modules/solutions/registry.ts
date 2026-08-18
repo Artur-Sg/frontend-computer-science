@@ -21,7 +21,8 @@ export type SolutionKey =
   | 'graph'
   | 'regular-expressions'
   | 'advanced-regular-expressions'
-  | 'lookahead-lookbehind-regex';
+  | 'lookahead-lookbehind-regex'
+  | 'iterators';
 
 export const solutionLoaders: Record<SolutionKey, () => Promise<SolutionModule>> = {
   encoding: () => import('./encoding/solution'),
@@ -41,5 +42,6 @@ export const solutionLoaders: Record<SolutionKey, () => Promise<SolutionModule>>
   'graph': () => import('./graph/solution'),
   'regular-expressions': () => import('./regular-expressions/solution'),
   'advanced-regular-expressions': () => import('./advanced-regular-expressions/solution'),
-  'lookahead-lookbehind-regex': () => import('./lookahead-lookbehind-regex/solution')
+  'lookahead-lookbehind-regex': () => import('./lookahead-lookbehind-regex/solution'),
+  'iterators': () => import('./iterators/solution')
 };

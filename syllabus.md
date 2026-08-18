@@ -92,6 +92,10 @@
    - ДЗ: `lectures/22-lookahead-lookbehind-regex/homework/homework.md`
    - Решение: `lectures/22-lookahead-lookbehind-regex/homework/solution.md`
 23. Паттерн "Итератор". Итерируемые объекты. Рекурсивные итераторы. Ленивые вычисления.
+   - Теория: `lectures/23-iterators/theory.md`
+   - Практика: `lectures/23-iterators/practice.md`
+   - ДЗ: `lectures/23-iterators/homework/homework.md`
+   - Решение: `lectures/23-iterators/homework/solution.md`
 24. Продвинутые итераторы. Продьюсеры, адаптеры, агрегаторы и коллекторы.
 25. Автоматы и генераторы. Поточная обработка данных.
 26. Парсеры. Парсерные комбинаторы.

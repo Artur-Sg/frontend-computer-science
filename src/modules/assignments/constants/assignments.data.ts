@@ -21,7 +21,8 @@ export type Assignment = {
     | 'graph'
     | 'regular-expressions'
     | 'advanced-regular-expressions'
-    | 'lookahead-lookbehind-regex';
+    | 'lookahead-lookbehind-regex'
+    | 'iterators';
 };
 
 export const assignments: Assignment[] = [
@@ -226,5 +227,18 @@ export const assignments: Assignment[] = [
 - \`passwordRegex\` проверяет строку целиком: длину от 8 до 20 символов, наличие заглавной буквы, строчной буквы, цифры и спецсимвола из набора \`!@#$%^&*\`.
 - Для требований пароля используются опережающие проверки \`(?=...)\`: они проверяют обязательные условия, но не забирают символы из строки.`,
     solutionModule: 'lookahead-lookbehind-regex'
+  },
+  {
+    id: 'hw-23',
+    title: '№23. Паттерн "Итератор"',
+    taskPath: 'lectures/23-iterators/homework/homework.md',
+    solutionTldr: `### TL;DR
+
+- Подготовлены три задачи по итераторам: случайные числа, диапазон \`Range\` и ленивый обход DOM.
+- \`random(min, max)\` уже реализован как бесконечный ручной итератор: каждый вызов \`next()\` выдаёт новое случайное целое число.
+- \`Range\` уже реализован как итерируемый объект: \`for...of\`, \`Array.from\` и spread обходят диапазон от начала к концу.
+- \`Range.reverse()\` возвращает новый диапазон с границами в обратном порядке, поэтому его можно обходить отдельно через \`Array.from\`, spread или \`for...of\`.
+- \`querySelectorAllLazy(selector, root)\` уже реализован как ленивый итератор по DOM через \`TreeWalker\` с фильтром: обход дерева продолжается только при следующем вызове \`next()\`.`,
+    solutionModule: 'iterators'
   }
 ];
