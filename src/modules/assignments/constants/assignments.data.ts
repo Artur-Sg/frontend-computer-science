@@ -22,7 +22,8 @@ export type Assignment = {
     | 'regular-expressions'
     | 'advanced-regular-expressions'
     | 'lookahead-lookbehind-regex'
-    | 'iterators';
+    | 'iterators'
+    | 'promise-api';
 };
 
 export const assignments: Assignment[] = [
@@ -240,5 +241,11 @@ export const assignments: Assignment[] = [
 - \`Range.reverse()\` возвращает новый диапазон с границами в обратном порядке, поэтому его можно обходить отдельно через \`Array.from\`, spread или \`for...of\`.
 - \`querySelectorAllLazy(selector, root)\` уже реализован как ленивый итератор по DOM через \`TreeWalker\` с фильтром: обход дерева продолжается только при следующем вызове \`next()\`.`,
     solutionModule: 'iterators'
+  },
+  {
+    id: 'hw-31',
+    title: '№31. Promise API и Thenable объекты',
+    taskPath: 'lectures/31-promise-api/homework/homework.md',
+    solutionModule: 'promise-api'
   }
 ];

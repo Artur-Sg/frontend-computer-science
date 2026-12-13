@@ -22,7 +22,8 @@ export type SolutionKey =
   | 'regular-expressions'
   | 'advanced-regular-expressions'
   | 'lookahead-lookbehind-regex'
-  | 'iterators';
+  | 'iterators'
+  | 'promise-api';
 
 export const solutionLoaders: Record<SolutionKey, () => Promise<SolutionModule>> = {
   encoding: () => import('./encoding/solution'),
@@ -43,5 +44,6 @@ export const solutionLoaders: Record<SolutionKey, () => Promise<SolutionModule>>
   'regular-expressions': () => import('./regular-expressions/solution'),
   'advanced-regular-expressions': () => import('./advanced-regular-expressions/solution'),
   'lookahead-lookbehind-regex': () => import('./lookahead-lookbehind-regex/solution'),
-  'iterators': () => import('./iterators/solution')
+  'iterators': () => import('./iterators/solution'),
+  'promise-api': () => import('./promise-api/solution')
 };
